@@ -3,7 +3,6 @@
  */
 
 import path from "node:path";
-import sharp from "sharp";
 import type { ExtractResult } from "./types.js";
 import {
   getMimeType,
@@ -90,6 +89,8 @@ export async function resizeImage(
   if (maxDimension <= 0) return buffer;
 
   try {
+    const { default: sharp } = await import("sharp");
+
     if (isBmpFile(filePath)) {
       const { pixels, width, height, channels } = decodeBmp(buffer);
       const ch = channels as 3 | 4;

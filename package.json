@@ -80,7 +80,13 @@
   },
   "homepage": "https://github.com/MrDoe/OpenCodeRAG#readme",
   "peerDependencies": {
-    "@opencode-ai/plugin": ">=1.0.0"
+    "@opencode-ai/plugin": ">=1.0.0",
+    "sharp": ">=0.32.0"
+  },
+  "peerDependenciesMeta": {
+    "sharp": {
+      "optional": true
+    }
   },
   "dependencies": {
     "@e965/xlsx": "^0.20.3",
@@ -96,7 +102,6 @@
     "p-limit": "^7.3.0",
     "pdfjs-dist": "^5.7.284",
     "picocolors": "^1.1.1",
-    "sharp": "^0.35.2",
     "web-tree-sitter": "^0.26.9",
     "word-extractor": "^1.0.4"
   },
@@ -118,7 +123,8 @@
     "tailwindcss": "^3.4.19",
     "tree-sitter-cli": "^0.26.9",
     "tsx": "^4.22.4",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "sharp": ">=0.32.0"
   },
   "overrides": {
     "uuid": "^11.1.1",
